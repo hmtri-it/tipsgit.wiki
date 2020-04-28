@@ -1,4 +1,4 @@
-Welcome to the tipsgit wiki!
+Welcome to the tipsgit wiki create by hmtri-it!
 # tipsgit
 # Tips use Git command
 
